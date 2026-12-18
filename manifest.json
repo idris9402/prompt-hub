@@ -1,0 +1,12 @@
+{
+  "name": "Prompt Hub",
+  "short_name": "Prompt Hub",
+  "description": "Smart AI Prompt Library",
+  "start_url": ".",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ar",
+  "theme_color": "#172033",
+  "background_color": "#f5f7fb",
+  "icons": []
+}
